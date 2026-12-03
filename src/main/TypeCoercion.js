@@ -92,7 +92,7 @@ a12.innerText = toBoolean(null) + 6;
   * @return String
   */
  function toString(a){
-     //    code here
+    return String(a);
  }
 
  /**
@@ -101,7 +101,7 @@ a12.innerText = toBoolean(null) + 6;
   * @return Number
   */
  function toNumber(a){
-     //    code here
+    return Number(a);
  }
 
  /**
@@ -110,7 +110,7 @@ a12.innerText = toBoolean(null) + 6;
   * @return Boolean
   */
  function toBoolean(a){
-     //    code here
+    return Boolean(a);
  }
 
  /*  OPTIONAL PRACTICE: For additional practice, try converting different types of variables to other types and observe the results.
