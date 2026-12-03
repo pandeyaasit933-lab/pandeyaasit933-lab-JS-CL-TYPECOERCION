@@ -42,7 +42,7 @@ a8.innerText = tripleEquals("5", "5");
  * @param b
  */
 function doubleEquals(a, b){
-    //    code here
+    return a == b;
 }
 
 
@@ -54,7 +54,7 @@ function doubleEquals(a, b){
  * @param b
  */
 function tripleEquals(a, b){
-    //    code here
+    return a === b;
 }
 
 /*  OPTIONAL PRACTICE: If you want more practice later, try using the "typeof" method in JS; this operator returns
